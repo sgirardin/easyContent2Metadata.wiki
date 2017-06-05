@@ -1,0 +1,3 @@
+Welcome to the EasyContent2Metadata wiki!
+
+For the moment this add-on is still in development...
